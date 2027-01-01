@@ -1,0 +1,31 @@
+# Modelo de dados conceitual — DívidaAtiva-IA
+
+**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura. Modelo conceitual inicial, sem esquema físico.
+
+## Entidades candidatas (a validar)
+
+Derivadas dos módulos do catálogo:
+
+- importação e validação de créditos;
+- inscrição e histórico do débito;
+- emissão de notificações e documentos;
+- acordos e parcelamentos;
+- controle de pagamentos e saldo;
+- remessa à Procuradoria;
+- acompanhamento de medidas de cobrança;
+- relatórios por exercício, natureza e situação;
+
+## Diretrizes
+
+- Identificadores estáveis e histórico de alterações (auditoria).
+- Dados pessoais minimizados, com base legal, retenção e controle de acesso (LGPD).
+- Referências a outros sistemas por identificador e API, sem duplicar cadastros mestres.
+- Estados e transições explícitos para processos com prazo ou decisão administrativa.
+- Exportação em formatos abertos quando a informação for pública.
+
+O detalhamento (entidades, atributos, relacionamentos, dicionário de dados) é etapa da validação de escopo, antes da implementação.
+
+---
+
+**BRASMASTER**
+<!-- Rodapé institucional exigido em todos os sistemas. CNPJ e contato: a inserir após confirmação — não inventar. -->
